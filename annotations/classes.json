@@ -1,0 +1,19 @@
+{
+  "mask_channels": {
+    "R": "whole plant (255 = plant)",
+    "G": "plant-part instance id",
+    "B": "sheet-object instance id"
+  },
+  "plant_part_classes": [
+    "compound_leaf",
+    "rachis",
+    "terminal_leaf"
+  ],
+  "object_classes": [
+    "barcode",
+    "color_bar",
+    "index_card",
+    "measurement_bar",
+    "stamp"
+  ]
+}
