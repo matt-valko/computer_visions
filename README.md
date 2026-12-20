@@ -21,6 +21,7 @@ Please cite it when using the data.
 | `masks_full/<i>.png` | Masks at each photograph's full resolution, aligned with `images/` |
 | `annotations/classes.json` | Class ids and names |
 | `annotations/instances.csv` | One row per annotated object: class, bounding box and area (at 224 px) |
+| `docs/mask_review.md` | How the objects SAM could not confirm were reviewed in later work |
 
 `<i>` runs from 0 to 1080 and is the same sheet in every folder.
 
